@@ -1,0 +1,8 @@
+2026-06-11 23:37:55,749 - ERROR - ValueError: Invalid numeric input.
+2026-06-11 23:37:57,617 - ERROR - ValueError: Invalid numeric input.
+2026-06-11 23:37:59,837 - ERROR - ValueError: Invalid numeric input.
+2026-06-11 23:38:04,832 - INFO - Deposit successful: +1000000 VND. Current Balance: 1000000
+2026-06-11 23:38:19,847 - INFO - Transfer successful: -200000 VND to 0999999999. Current Balance: 800000
+2026-06-11 23:38:30,827 - INFO - Balance checked. Current Balance: 800000
+2026-06-11 23:38:32,837 - INFO - System shutdown
+2026-06-11 23:38:56,922 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
